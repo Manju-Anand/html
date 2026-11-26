@@ -50,6 +50,61 @@ function elec() {
 //         default:
 //             console.log("Invalid opertaor");
 // }
-for(let i=1;i<=50;i++){
-    console.log ("Number is : " + i );
+// for(let i=1;i<=50;i++){
+//     console.log ("Number is : " + i );
+// }
+// let i=1;
+// while(i<=5){
+//     console.log(i);
+//     i++;
+// }
+// let i=10;
+// do{
+//     console.log("Hello JS");
+// } while (i<5);
+// let choice;
+// do {
+
+//     console.log("1. Pizza");
+//     console.log("2. Burger");
+//     console.log("3. Juice");
+//     console.log("4. exit");
+
+
+//     choice = Number(prompt("Select Your Choice"));
+//     if(choice===1){
+//         console.log("Pizza Selected");
+//     } else if(choice===2){
+//         console.log("Burger Selected");
+//     } else if(choice===3){
+//         console.log("Juice Selected");
+//     } 
+
+
+// } while(choice!==4);
+// console.log("Thank You");
+let menu = ["Home", "About Us", "Services", "Contact Us"];
+let navbar = document.getElementById("navbar");
+for (let i of menu) {
+    let link = document.createElement("a");
+    link.textContent = i;
+    link.href = "#" + i.toLowerCase();
+    navbar.appendChild(link);
+}
+let images = [
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJ4IZbkwwyJD4dq7MObC7x1gpYN0xVkTOV_X9T9ZCMQ&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Y0gi55HZHJ_9Tqz9Za1lSjwwoYuNknsLv6snN2eO7w&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ0AV0nVoEDBQGeup06iM0kSKZCsnQ6YX8erVWuXIQsQ&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT058b8vbEPQ6d2EuII5fD3Wu75qvreciqzKJE2PWZ68g&s=10"
+];
+
+let gallery = document.getElementById("gallery");
+
+for (let i of images) {
+
+    let img = document.createElement("img");
+
+    img.src = i;
+
+    gallery.appendChild(img);
 }
