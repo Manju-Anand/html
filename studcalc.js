@@ -83,28 +83,75 @@ function elec() {
 
 // } while(choice!==4);
 // console.log("Thank You");
-let menu = ["Home", "About Us", "Services", "Contact Us"];
-let navbar = document.getElementById("navbar");
-for (let i of menu) {
-    let link = document.createElement("a");
-    link.textContent = i;
-    link.href = "#" + i.toLowerCase();
-    navbar.appendChild(link);
-}
-let images = [
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJ4IZbkwwyJD4dq7MObC7x1gpYN0xVkTOV_X9T9ZCMQ&s=10",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Y0gi55HZHJ_9Tqz9Za1lSjwwoYuNknsLv6snN2eO7w&s=10",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ0AV0nVoEDBQGeup06iM0kSKZCsnQ6YX8erVWuXIQsQ&s=10",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT058b8vbEPQ6d2EuII5fD3Wu75qvreciqzKJE2PWZ68g&s=10"
+// let menu = ["Home", "About Us", "Services", "Contact Us"];
+// let navbar = document.getElementById("navbar");
+// for (let i of menu) {
+//     let link = document.createElement("a");
+//     link.textContent = i;
+//     link.href = "#" + i.toLowerCase();
+//     navbar.appendChild(link);
+// }
+// let images = [
+//     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJ4IZbkwwyJD4dq7MObC7x1gpYN0xVkTOV_X9T9ZCMQ&s=10",
+//     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Y0gi55HZHJ_9Tqz9Za1lSjwwoYuNknsLv6snN2eO7w&s=10",
+//     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ0AV0nVoEDBQGeup06iM0kSKZCsnQ6YX8erVWuXIQsQ&s=10",
+//     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT058b8vbEPQ6d2EuII5fD3Wu75qvreciqzKJE2PWZ68g&s=10"
+// ];
+
+// let gallery = document.getElementById("gallery");
+
+// for (let i of images) {
+
+//     let img = document.createElement("img");
+
+//     img.src = i;
+
+//     gallery.appendChild(img);
+// }
+
+const products = [
+    { id:1, name: "Laptop", price: 1000, stock: 5 },
+    { id:2, name: "Phone", price: 500, stock: 10 },
+    { id:3, name: "Tablet", price: 300, stock: 8 },
+    { id:4, name: "Headphones", price: 100, stock: 15 },
+    { id:5, name: "Smartwatch", price: 200, stock: 3 }
 ];
 
-let gallery = document.getElementById("gallery");
+// const hasLowstock = products.some(product => product.stock < 5);
+// console.log("Is there any product with low stock? " + hasLowstock);
 
-for (let i of images) {
+// const haslowstock = products.every(product => product.stock > 0);
+// console.log("Are all products in stock? " + haslowstock);
 
-    let img = document.createElement("img");
+// const totalStock = products.reduce((accumulator, product) => accumulator + product.stock, 0);
+// console.log("Total stock of all products: " + totalStock);
 
-    img.src = i;
 
-    gallery.appendChild(img);
-}
+    console.log(products);
+
+
+products.forEach(product => {
+    console.log("Product Name: " + product.name);
+});
+
+const result = products.filter(function(product) {
+    return product.price < 300;
+});
+
+console.log(result);
+let result1 = products.find(function(product) {
+    return product.id === 4;
+});
+
+console.log(result1);
+
+let result2 = products.filter(function(product) {
+    return product.stock < 10;
+});
+
+console.log(result2);
+
+
+
+
+
