@@ -57,7 +57,7 @@ let nameUpper = names.map(function(name) {
 console.log(nameUpper);
 // =========================================
 let prices = [100, 200, 300, 400, 500];
-
+let tprice=0;
 let taxPrices = prices.map(function(price) {
     tprice = price * 10/100; 
     return price + tprice;
