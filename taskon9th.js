@@ -57,11 +57,9 @@ registerForm.addEventListener("submit", function(event) {
 //     // You can perform further actions here, such as sending the data to a server or validating the inputs.
 // });
 
-// if (usernameInput.value === "" ) {
-//    console.log("Please enter your name");
-//   } else { console.log("Valid name"); 
 
-//   }
+
+// =================== task on 11th Dec ==============================
   registerForm.addEventListener("submit", function(event) {
     event.preventDefault();
     const name = usernameInput.value.trim();
