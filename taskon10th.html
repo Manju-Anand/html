@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>User Information Form</h1>
+    <form id="userForm">
+        <label for="username">Username:</label>
+
+
+        <input type="text" id="username" name="username">
+
+
+        <button type="submit" id="submit">Submit</button>
+    </form>
+    <p id="output"></p>
+
+    <script>
+        let form = document.getElementById('userForm');
+        const output = document.getElementById('output');
+        let usernameInput = document.getElementById('username');
+        const submitButton = document.querySelector('#submit');
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            // console.log("Form submitted");
+            let username = usernameInput.value;
+            if(username === "") {
+                output.innerText = "Please enter a username.";
+               
+            }   else {
+                output.innerText = `${username}`;
+            }
+            
+
+        });
+    </script>
+</body>
+
+</html>
